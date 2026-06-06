@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta carset="UTF-8">
+        <title>Romantic Love Story</title>
+        <style>
+            body{
+                margin:0;
+                height:100vh;
+                overflow:hidden;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                background:linear-radient(to top,#000,#1a1a1a);
+                font-family:sans-serif;
+            }
+            .glow{
+position:absolute;
+width:300px;
+height:300px;
+background:radial-gradient(circle,rgba(255,0,150,0.25),transparent 70%);
+border:hidden;
+animation:move 6s infinite alternate;
+
+            }
+            @keyframes move{
+from{transform:translate(-120px,-120px)}
+to{transform:translate(120px,120px);}
+
+            }
+            .rain{
+                position:absolute;
+                width:100%;
+                height:100%;
+                background:url("https://i.imgur.com/6YnQ2n.png");
+                opacity:0.2;
+                animation:rain 0.3s linear infinite;
+            }
+            @keyframes rain{
+                from{background-position:0 0;}
+                to{background-position:0 100%;}
+            }
+            .container{
+                text-align:center;
+                color:white;
+                z-index:2;
+            }
+            h1{
+                font-size:24px;
+                text-shadow:0 0 10px pink;
+            
+            }
+            .dance{
+                width:320px;
+                height:420px;
+                border-radius:15px;
+                overflow:hidden;
+                box-shadow:0 0 30px rgba(255,255,255,0.2);
+                animation:sway 3s infinite ease-in-out;
+
+            }
+            .dance img{
+                width:100%;
+                height:100%;
+                object-fit:cover;
+
+            }
+            @keframes sway{
+                0%,100%{transform:scale(1);}
+                50%{transform:scale(1.3);}
+            }
+            audio{
+                margin-top:10px;
+                width:250px;
+
+            }
+            </style>
+            </head>
+
+            <body>
+
+                <div class="rain"></div>
+                <div class="glow"></div>
+                <div class="glow"></div>
+
+                <div class="container"></div>
+
+
+                <div class="dance">
+                    <img
+                    src="https://www.istockphoto.com/photo/my-love-my-first-source-of-comfort-gm1084373512-290952584"
+                    </div>
+                    <div class="heart"</div
+                    <audio controls autoplay loop>
+                        <source src="song.mp3" type="audio/mpeg">
+                        </audio>
+                    
+                        </div>
+                        </body>
+                        </html>html>
+ 
+            
